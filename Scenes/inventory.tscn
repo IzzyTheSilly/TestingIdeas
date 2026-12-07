@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://df7w8rq6mh8h3"]
+[gd_scene format=3 uid="uid://df7w8rq6mh8h3"]
 
 [ext_resource type="Script" uid="uid://b2bo0pyr62sli" path="res://Scripts/player_inventory.gd" id="1_plf5x"]
 [ext_resource type="Resource" uid="uid://ywyxgrms4ipy" path="res://Scripts/Resources/Inventory/player_inventory.tres" id="2_4h0xl"]
@@ -8,7 +8,7 @@
 [ext_resource type="FontFile" uid="uid://u4o4tfvnmq87" path="res://Visuals/Fonts/Montserrat-Medium.ttf" id="5_plxdc"]
 [ext_resource type="Texture2D" uid="uid://curpwdji5jpjl" path="res://Visuals/Images/icon.svg" id="7_7bvax"]
 
-[node name="Inventory" type="Control" node_paths=PackedStringArray("selected_item_image", "selected_item_name", "selected_item_description", "item_grid", "grabbed_slot_display", "scroll_area")]
+[node name="Inventory" type="Control" unique_id=418015821 node_paths=PackedStringArray("selected_item_image", "selected_item_name", "selected_item_description", "item_grid", "grabbed_slot_display", "scroll_area")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -33,7 +33,7 @@ switch_slot_1 = 0
 switch_slot_2 = 13
 metadata/_edit_horizontal_guides_ = []
 
-[node name="InventoryBG" type="NinePatchRect" parent="."]
+[node name="InventoryBG" type="NinePatchRect" parent="." unique_id=878310515]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -47,7 +47,7 @@ patch_margin_top = 9
 patch_margin_right = 9
 patch_margin_bottom = 9
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=819159828]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -61,12 +61,12 @@ grow_vertical = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="InventoryItems" type="Control" parent="HBoxContainer"]
+[node name="InventoryItems" type="Control" parent="HBoxContainer" unique_id=1917846150]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 1.5
 
-[node name="InventoryItemsBG" type="NinePatchRect" parent="HBoxContainer/InventoryItems"]
+[node name="InventoryItemsBG" type="NinePatchRect" parent="HBoxContainer/InventoryItems" unique_id=25786909]
 self_modulate = Color(1, 0.803922, 0.447059, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -82,7 +82,7 @@ patch_margin_top = 14
 patch_margin_right = 14
 patch_margin_bottom = 14
 
-[node name="ItemsScroll" type="ScrollContainer" parent="HBoxContainer/InventoryItems"]
+[node name="ItemsScroll" type="ScrollContainer" parent="HBoxContainer/InventoryItems" unique_id=52300571]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -97,7 +97,7 @@ mouse_filter = 2
 scroll_vertical_custom_step = 20.0
 horizontal_scroll_mode = 0
 
-[node name="Items" type="GridContainer" parent="HBoxContainer/InventoryItems/ItemsScroll"]
+[node name="Items" type="GridContainer" parent="HBoxContainer/InventoryItems/ItemsScroll" unique_id=1470245047]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 2
@@ -105,11 +105,11 @@ theme_override_constants/h_separation = 13
 theme_override_constants/v_separation = 9
 columns = 5
 
-[node name="InventoryDescription" type="Control" parent="HBoxContainer"]
+[node name="InventoryDescription" type="Control" parent="HBoxContainer" unique_id=1377469267]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="InventoryDescriptionBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription"]
+[node name="InventoryDescriptionBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription" unique_id=1426395251]
 self_modulate = Color(1, 0.788814, 0.541173, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -124,7 +124,7 @@ patch_margin_top = 14
 patch_margin_right = 14
 patch_margin_bottom = 14
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/InventoryDescription"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/InventoryDescription" unique_id=529490254]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -137,7 +137,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10
 
-[node name="ItemImageBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription/VBoxContainer"]
+[node name="ItemImageBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription/VBoxContainer" unique_id=1097592780]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("3_m1j7q")
@@ -149,7 +149,7 @@ patch_margin_bottom = 4
 axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
-[node name="ItemImage" type="TextureRect" parent="HBoxContainer/InventoryDescription/VBoxContainer/ItemImageBG"]
+[node name="ItemImage" type="TextureRect" parent="HBoxContainer/InventoryDescription/VBoxContainer/ItemImageBG" unique_id=285483903]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -163,13 +163,13 @@ grow_vertical = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="ItemNameText" type="RichTextLabel" parent="HBoxContainer/InventoryDescription/VBoxContainer"]
+[node name="ItemNameText" type="RichTextLabel" parent="HBoxContainer/InventoryDescription/VBoxContainer" unique_id=459304021]
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("5_plxdc")
 bbcode_enabled = true
 fit_content = true
 
-[node name="ItemDescriptionTextBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription/VBoxContainer"]
+[node name="ItemDescriptionTextBG" type="NinePatchRect" parent="HBoxContainer/InventoryDescription/VBoxContainer" unique_id=942832110]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
@@ -179,7 +179,7 @@ patch_margin_top = 3
 patch_margin_right = 3
 patch_margin_bottom = 3
 
-[node name="ItemDescriptionText" type="RichTextLabel" parent="HBoxContainer/InventoryDescription/VBoxContainer/ItemDescriptionTextBG"]
+[node name="ItemDescriptionText" type="RichTextLabel" parent="HBoxContainer/InventoryDescription/VBoxContainer/ItemDescriptionTextBG" unique_id=172300538]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 1
 anchors_preset = 15
@@ -195,18 +195,18 @@ theme_override_fonts/normal_font = ExtResource("5_plxdc")
 bbcode_enabled = true
 scroll_active = false
 
-[node name="AspectRatioContainer" type="AspectRatioContainer" parent="HBoxContainer/InventoryDescription/VBoxContainer"]
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="HBoxContainer/InventoryDescription/VBoxContainer" unique_id=1592383118]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.5
 
-[node name="TextureButton" type="TextureButton" parent="HBoxContainer/InventoryDescription/VBoxContainer/AspectRatioContainer"]
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer/InventoryDescription/VBoxContainer/AspectRatioContainer" unique_id=339185052]
 layout_mode = 2
 texture_normal = ExtResource("7_7bvax")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="GrabbedSlotDisplay" parent="." instance=ExtResource("4_7xhhw")]
+[node name="GrabbedSlotDisplay" parent="." unique_id=1637568955 instance=ExtResource("4_7xhhw")]
 visible = false
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 0
